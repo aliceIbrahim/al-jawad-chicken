@@ -12,7 +12,7 @@ const menuData = [
     id: "sandwiches",
     name: "السندويشات",
     items: [
-      { name: "ساندويش دجاج كبير", price: 450000, description: "ساندويش دجاج بحجم كبير." },
+      { name: "ساندويش دجاج كبير", price: 450000, description: "ساندويش دجاج بحجم كبير." ,image:"assets/ساندويش دجاج كبير.jpg"},
       { name: "ساندويش دجاج صغير", price: 300000, description: "ساندويش دجاج بحجم صغير." },
       { name: "ساندويش طاووق كبير", price: 450000, description: "ساندويش طاووق بحجم كبير." },
       { name: "ساندويش طاووق صغير", price: 300000, description: "ساندويش طاووق بحجم صغير." },
@@ -23,7 +23,7 @@ const menuData = [
     id: "meals",
     name: "الوجبات",
     items: [
-      { name: "وجبة دجاج كبيرة", price: 650000, description: "وجبة دجاج بحجم كبير." },
+      { name: "وجبة دجاج كبيرة", price: 650000, description: "وجبة دجاج بحجم كبير." ,image:"assets/وجبة دجاج كبيرة.jpg"},
       { name: "وجبة دجاج صغيرة", price: 450000, description: "وجبة دجاج بحجم صغير." },
       { name: "وجبة طاووق كبيرة", price: 650000, description: "وجبة طاووق بحجم كبير." },
       { name: "وجبة طاووق صغيرة", price: 450000, description: "وجبة طاووق بحجم صغير." },
@@ -34,7 +34,7 @@ const menuData = [
     id: "sides-drinks",
     name: "البطاطا والمشروبات",
     items: [
-      { name: "علبة بطاطا كبيرة", price: 450000, description: "بطاطا مقلية بحجم كبير." },
+      { name: "علبة بطاطا كبيرة", price: 450000, description: "بطاطا مقلية بحجم كبير." ,image:"assets/علبة بطاطا كبيرة.jpg"},
       { name: "علبة بطاطا صغيرة", price: 300000, description: "بطاطا مقلية بحجم صغير." },
       { name: "فتوش", price: 350000, description: "فتوش طازج." },
       { name: "حمص", price: 200000, description: "حمص." },
@@ -134,3 +134,38 @@ function setupCategoryNavigation() {
 createCategoryTabs();
 createMenu();
 setupCategoryNavigation();
+
+const themeToggle = document.getElementById("themeToggle");
+const themeIcon = document.getElementById("themeIcon");
+const metaThemeColor = document.querySelector('meta[name="theme-color"]');
+
+function setTheme(theme) {
+  document.documentElement.setAttribute("data-theme", theme);
+  localStorage.setItem("theme", theme);
+
+  if (metaThemeColor) {
+    metaThemeColor.setAttribute("content", theme === "dark" ? "#08090a" : "#f6f7f9");
+  }
+
+  themeIcon.textContent = theme === "dark" ? "☀️" : "🌙";
+}
+
+// Load saved theme
+const savedTheme = localStorage.getItem("theme");
+
+if (savedTheme) {
+    setTheme(savedTheme);
+} else {
+    setTheme("dark");
+}
+
+// Toggle theme
+themeToggle.addEventListener("click", () => {
+    const currentTheme =
+        document.documentElement.getAttribute("data-theme");
+
+    const newTheme =
+        currentTheme === "dark" ? "light" : "dark";
+
+    setTheme(newTheme);
+});
