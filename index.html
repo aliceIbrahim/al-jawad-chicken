@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0b0b0c" />
+  <meta name="description" content="Al-Jawad Chicken - فروج الجواد. Digital restaurant menu." />
+  <title>فروج الجواد | Al-Jawad Chicken</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="فروج الجواد">
+        <img src="assets/logo.jpg" alt="فروج الجواد - Al-Jawad Chicken" />
+        <div class="brand-copy">
+          <strong>فروج الجواد</strong>
+          <span>Al-Jawad Chicken</span>
+        </div>
+      </a>
+
+      <a class="phone-button" href="tel:+96179369988" aria-label="اتصل بنا">
+        <span>☎</span>
+        <span class="phone-text">79 369 988</span>
+      </a>
+    </header>
+
+    <main>
+      <section class="hero" aria-label="Al-Jawad Chicken">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <span class="eyebrow">AL-JAWAD CHICKEN</span>
+          <h1>فروج الجواد</h1>
+          <p>طعم على أصوله، من الفروج إلى السندويشات.</p>
+          <a class="hero-cta" href="#menu">The menu<span>↓</span></a>
+        </div>
+      </section>
+
+      <nav class="category-nav" aria-label="أقسام المنيو" id="categoryNav"></nav>
+
+      <section class="menu-section" id="menu">
+        <div id="menuContent"></div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <strong>فروج الجواد</strong>
+      <span>Al-Jawad Chicken</span>
+      <small>© 2026 Al-Jawad Chicken</small>
+    </footer>
+  </div>
+
+  <script src="menu.js"></script>
+</body>
+</html>
