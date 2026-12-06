@@ -197,12 +197,17 @@ button {
   margin: 14px 14px 0;
   overflow: hidden;
   border-radius: 24px;
-  background:
-    linear-gradient(135deg, #17191b 0%, #08090a 58%, #26080a 100%);
+  background-image: url("/assets/backgroundLogo.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  /* background:
+    linear-gradient(135deg, #17191b 0%, #08090a 58%, #26080a 100%); */
   border: 1px solid var(--border);
   display: flex;
-  align-items: flex-end;
+  align-items: center;
   box-shadow: 0 14px 34px rgba(0, 0, 0, .08);
+  overflow: hidden;
 }
 
 .hero::before,
@@ -232,16 +237,15 @@ button {
 .hero-overlay {
   position: absolute;
   inset: 0;
-  background:
-    linear-gradient(0deg, rgba(0, 0, 0, .94) 0%, rgba(0, 0, 0, .25) 70%),
-    repeating-linear-gradient(135deg, transparent 0 20px, rgba(255, 255, 255, .018) 20px 21px);
+  z-index: 1;
 }
 
 .hero-content {
   position: relative;
-  z-index: 1;
+  z-index: 2;
   padding: 30px 24px 26px;
   max-width: 620px;
+  top: 140px;
 }
 
 .eyebrow {

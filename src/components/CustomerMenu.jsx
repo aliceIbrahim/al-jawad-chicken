@@ -21,8 +21,6 @@ function HeroSection() {
     <section className="hero" aria-label="Al-Jawad Chicken">
       <div className="hero-overlay" />
       <div className="hero-content">
-        <span className="eyebrow">AL-JAWAD CHICKEN</span>
-        <h1>فروج الجواد</h1>
         <p>طعم على أصوله، من الفروج إلى السندويشات.</p>
         <a className="hero-cta" href="#menu" onClick={event => { event.preventDefault(); document.getElementById("menu")?.scrollIntoView({ behavior: "smooth" }); }}>The menu<span>↓</span></a>
       </div>

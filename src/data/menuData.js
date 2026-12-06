@@ -14,7 +14,7 @@ export const initialMenuItems = [
   { id: 3, categoryId: 'grill', name: 'نصف فروج سفاين على الفحم', price: 750000, description: 'نصف فروج سفاين على الفحم.', status: 'available' },
 
   // sandwiches 
-  { id: 4, categoryId: 'sandwiches', name: 'ساندويش دجاج كبير', price: 400000, description: 'ساندويش دجاج بحجم كبير.', image: '/assets/sandwich-chicken-large.jpg', status: 'available' },
+  { id: 4, categoryId: 'sandwiches', name: 'ساندويش دجاج كبير', price: 450000, description: 'ساندويش دجاج بحجم كبير.', image: '/assets/sandwich-chicken-large.jpg', status: 'available' },
   { id: 5, categoryId: 'sandwiches', name: 'ساندويش دجاج وسط', price: 300000, description: 'ساندويش دجاج بحجم وسط.', status: 'available' },
   { id: 6, categoryId: 'sandwiches', name: 'ساندويش طاووق كبير', price: 400000, description: 'ساندويش طاووق بحجم كبير.', status: 'available' },
   { id: 7, categoryId: 'sandwiches', name: 'ساندويش طاووق وسط', price: 300000, description: 'ساندويش طاووق بحجم وسط.', status: 'available' },
@@ -26,7 +26,7 @@ export const initialMenuItems = [
   { id: 11, categoryId: 'meals', name: 'وجبة فخاد 6 قطع', price: 600000, description: 'وجبة فخاد مشوي بحجم كبير.', status: 'available' },
   { id: 12, categoryId: 'meals', name: 'وجبة كريسبي 3 قطع', price: 500000, description: '', image: '', status: 'available' },
   { id: 13, categoryId: 'meals', name: 'وجبة كريسبي 6 قطع', price: 800000, description: '', image: '', status: 'available' },
-  { id: 14, categoryId: 'meals', name: 'كعكة بالجبنة', price: 600000, description: '', image: '', status: 'available' },
+  { id: 14, categoryId: 'meals', name: 'كعكة دجاج بالجبنة', price: 600000, description: 'كعكة دجاج بالجبنة مشوية على الفحم + كبيس + صوص ثوم + صوص حار + سلطة مايونيز + بطاطا', image: '/assets/chicken-cheese.jpg', status: 'available' },
   { id: 15, categoryId: 'meals', name: 'وجبة طاووق كبيرة', price: 600000, description: '', image: '', status: 'available' },
   { id: 16, categoryId: 'meals', name: 'وجبة طاووق صغيرة', price: 400000, description: '', image: '', status: 'available' },
   { id: 17, categoryId: 'meals', name: 'وجبة جوانح 8 قطع', price: 450000, description: '', image: '', status: 'available' },
